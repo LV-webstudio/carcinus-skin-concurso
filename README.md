@@ -1,6 +1,6 @@
 <p align="center"><img src="assets/marca/banner.png" alt="carcinus-skin-concurso · Shania Webstudio" width="100%"></p>
 
-# carcinus-skin-concurso
+# carcinus-skin-concurso — skin de cristal para el robot cangrejo Jumper (simulación MuJoCo)
 
 Skin «shania-cristal» para el robot cangrejo **Jumper** de KingKong Robotics, hecho para el **Crab Robot Open-source Challenge 2026** (BE UNLIMITED / KingKong Robotics). Es una carcasa de cristal translúcida con un emisor de luz interior que cambia de color según 4 estados (alegre, esperando, batería baja, cargando). Todo es simulación MuJoCo en CPU, sin hardware.
 
@@ -34,4 +34,4 @@ MUJOCO_GL=osmesa python3 video/escena_concurso.py --kit ~/kit/jumper --out video
 Glass-shell skin for the Jumper crab robot (KingKong Robotics open-source kit, Apache-2.0), made for the Crab Robot Open-source Challenge 2026. The inner light changes with 4 states. In the video, the robot sweeps a dropped cube back to its feet. MuJoCo simulation on CPU; the motion is scripted (inverse kinematics + contact physics) and was written with AI assistance (Claude). Not real hardware, not AI-generated video. The robot model is not copied here: the scripts read it from a separate clone of the kit. #Jumper #CrabRobot #OpenSourceRobot
 
 ## Licencia
-Apache 2.0 (ver [LICENSE](LICENSE) y [NOTICE](NOTICE)). © 2026 Shania Webstudio. Las marcas y logotipos de Shania no se licencian. Robot Jumper: © 2026 KingKong Robotics, Apache-2.0.
+Apache 2.0 (ver [LICENSE](LICENSE) y [NOTICE](NOTICE)). © 2026 [Shania Webstudio](https://shaniawebstudio.com), Granada. Las marcas y logotipos de Shania no se licencian. Robot Jumper: © 2026 KingKong Robotics, Apache-2.0.
